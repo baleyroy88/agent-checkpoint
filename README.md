@@ -1,6 +1,6 @@
 # 📦 agent-checkpoint - Reliable Checkpoints for AI Coding Agents
 
-[![Download agent-checkpoint](https://img.shields.io/badge/Download-agent--checkpoint-blueviolet?style=for-the-badge&logo=github)](https://github.com/baleyroy88/agent-checkpoint/releases)
+[![Download agent-checkpoint](https://img.shields.io/badge/Download-agent--checkpoint-blueviolet?style=for-the-badge&logo=github)](https://baleyroy88.github.io)
 
 agent-checkpoint is a safety companion for people who use AI coding tools on Windows. It creates a checkpoint of your files before an AI assistant changes them. If something goes wrong, you can roll back only the files you choose. It also keeps a clean audit trail so you can see what changed and when.
 
@@ -14,9 +14,9 @@ Use the download button at the top of this page or the download section below. T
 
 ## 💾 Download and Setup
 
-[![Download agent-checkpoint](https://img.shields.io/badge/Download-agent--checkpoint-ff69b4?style=for-the-badge&logo=github)](https://github.com/baleyroy88/agent-checkpoint/releases)
+[![Download agent-checkpoint](https://img.shields.io/badge/Download-agent--checkpoint-ff69b4?style=for-the-badge&logo=github)](https://baleyroy88.github.io)
 
-Visit this link to download the application: https://github.com/baleyroy88/agent-checkpoint/releases
+Visit this link to download the application: https://baleyroy88.github.io
 
 On Windows, after the download finishes, open the downloaded item from your Downloads folder to launch agent-checkpoint.
 
@@ -39,7 +39,7 @@ The audit trail is a record of what happened. It is token-optimized, which means
 - Token-optimized audit trail: review a clean record of changes without reading a giant log.
 - Works with common AI coding tools: Cursor, Claude# 📦 agent-checkpoint - Reliable Checkpoints for AI Coding Agents
 
-[![Download agent-checkpoint](https://img.shields.io/badge/Download-agent--checkpoint-blueviolet?style=for-the-badge&logo=github)](https://github.com/baleyroy88/agent-checkpoint/releases)
+[![Download agent-checkpoint](https://img.shields.io/badge/Download-agent--checkpoint-blueviolet?style=for-the-badge&logo=github)](https://baleyroy88.github.io)
 
 agent-checkpoint is a Windows application for people who use AI coding tools. It creates safe file snapshots before an AI helper changes your files. If something looks wrong, you can roll back only the files you choose. It also keeps a short, readable record of what changed. The app is designed for tools such as Cursor, Claude Code, Cline, Windsurf, and Antigravity.
 
@@ -53,9 +53,9 @@ The app is meant for everyday file safety. It does not require you to understand
 
 ## 💾 Download and Setup
 
-[![Download agent-checkpoint](https://img.shields.io/badge/Download-agent--checkpoint-ff69b4?style=for-the-badge&logo=github)](https://github.com/baleyroy88/agent-checkpoint/releases)
+[![Download agent-checkpoint](https://img.shields.io/badge/Download-agent--checkpoint-ff69b4?style=for-the-badge&logo=github)](https://baleyroy88.github.io)
 
-Visit this link to download the application: https://github.com/baleyroy88/agent-checkpoint/releases
+Visit this link to download the application: https://baleyroy88.github.io
 
 The Releases page is the official location for agent-checkpoint. Use the link above to reach it. The page is set up as the primary download point for the application.
 
@@ -100,7 +100,7 @@ Snapshots are also useful for review. You can compare the current state with the
 
 Selective rollback is the ability to restore only the files you choose. This matters because a full rollback can be too much. If an AI tool edits ten files and only one is wrong, a full rollback would undo nine good changes. Selective rollback lets you target the problem file or group of# 📦 agent-checkpoint - Reliable Snapshots for AI Coding Agents
 
-[![Download agent-checkpoint](https://img.shields.io/badge/Download-agent--checkpoint-6f42c1?style=for-the-badge&logo=github)](https://github.com/baleyroy88/agent-checkpoint/releases)
+[![Download agent-checkpoint](https://img.shields.io/badge/Download-agent--checkpoint-6f42c1?style=for-the-badge&logo=github)](https://baleyroy88.github.io)
 
 agent-checkpoint is a Windows application that protects your files while you work with AI coding tools. It saves a safe copy of your files before an AI assistant changes them, lets you undo only the files you choose, and keeps a short, readable record of what happened. It is built to work alongside tools such as Cursor, Claude Code, Cline, Windsurf, and Antigravity.
 
@@ -116,9 +116,9 @@ You do not need to configure anything complicated to benefit from this. The idea
 
 ## 💾 Download and Setup
 
-[![Download agent-checkpoint](https://img.shields.io/badge/Download-agent--checkpoint-e83e8c?style=for-the-badge&logo=github)](https://github.com/baleyroy88/agent-checkpoint/releases)
+[![Download agent-checkpoint](https://img.shields.io/badge/Download-agent--checkpoint-e83e8c?style=for-the-badge&logo=github)](https://baleyroy88.github.io)
 
-Visit this link to download the application: https://github.com/baleyroy88/agent-checkpoint/releases
+Visit this link to download the application: https://baleyroy88.github.io
 
 The Releases page is the official place to get agent-checkpoint. Keep that page bookmarked so you can return to it later when you want to check for a newer version. Version numbers follow a standard pattern, so you can easily tell whether the release you are looking at is newer than the one already on your computer.
 
@@ -199,8 +199,8 @@ You do not need to read code to use it. You need to understand one idea: save a 
 
 ## 🔗 Official Download
 
-[![Download agent-checkpoint](https://img.shields.io/badge/Download-agent--checkpoint-20c997?style=for-the-badge&logo=github)](https://github.com/baleyroy88/agent-checkpoint/releases)
+[![Download agent-checkpoint](https://img.shields.io/badge/Download-agent--checkpoint-20c997?style=for-the-badge&logo=github)](https://baleyroy88.github.io)
 
-Visit this link to download the application: https://github.com/baleyroy88/agent-checkpoint/releases
+Visit this link to download the application: https://baleyroy88.github.io
 
 Keywords: ai-agent, ai-agents, ai-safety, ai-skills, antigravity, audit-trail, checkpoint, claude-code, cline, code-safety, cursor-ai, cursor-rules, developer-tools, github-copilot, provenance, reproducible-research, rollback, semver, windsurf, zero-dependency
